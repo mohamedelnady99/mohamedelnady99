@@ -1,8 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6d28d9,100:06b6d4&height=220&section=header&text=Mohamed%20Nasr%20Elnady&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Solutions%20Engineer%20-%20Software%20and%20AI%20for%20Businesses&descAlignY=58&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6d28d9,100:06b6d4&height=220&section=header&text=Mohamed%20Nasr%20Elnady&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Forward%20Deployed%20Engineer%20-%20Shipping%20software%20and%20AI%20with%20customers&descAlignY=58&descSize=18" />
 
 <p align="center">
   <a href="https://github.com/mohamedelnady99">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=680&lines=Building+AI+agents+for+businesses+%F0%9F%A4%96;RAG+systems+that+know+your+data+%F0%9F%93%9A;Python+%C2%B7+Java+%C2%B7+Node.js+%C2%B7+TypeScript;Software+solutions%2C+end+to+end+%E2%9A%A1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Forward+Deployed+Engineer+%F0%9F%9A%80;From+discovery+call+to+production+deploy;Integrations+%C2%B7+AI+agents+%C2%B7+RAG+%C2%B7+Full-stack;Python+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+PHP" alt="Typing SVG" />
   </a>
 </p>
 
@@ -17,70 +17,97 @@
 
 ## 🧠 About me
 
-I design and build **software and AI solutions for companies**: AI agents that automate real work, RAG systems that answer from a company's own data, and the full-stack platforms around them, from the database and APIs to the interface.
+I'm a **Forward Deployed Engineer**: I sit with the customer, understand the real problem, and ship a working system into their environment, fast.
+
+For the last 3 years I've been the engineer between clients and code: scoping requirements, building across the full stack, integrating payment, shipping and ERP systems, setting up staging and production, and now deploying **AI agents and RAG systems** inside real businesses.
 
 ```python
-class SoftwareEngineer:
-    principles = ["OOP", "Clean Architecture", "SOLID", "Design Patterns"]
+class Engineer:
+    principles = ["OOP", "Clean Architecture", "SOLID", "Ship small, ship often"]
 
 
-class MohamedNasr(SoftwareEngineer):
-    title      = "AI Solutions Engineer"
-    experience = "2+ years shipping production software"
-    languages  = ["Python", "Java", "TypeScript", "JavaScript", "PHP"]
-    ai         = ["AI Agents", "RAG Systems", "LLM APIs", "Workflow Automation"]
-    backend    = ["FastAPI", "Node.js", "Express", "Laravel"]
-    frontend   = ["React", "Next.js", "React Native"]
-    location   = "Cairo, Egypt 🇪🇬  ·  Remote-friendly 🌍"
+class MohamedNasr(Engineer):
+    role       = "Forward Deployed Engineer"
+    experience = "3 years shipping production software for clients"
+    i_do       = ["Discovery with customers", "Rapid prototypes", "Integrations",
+                  "Production deployments", "AI agents & RAG", "Support & iteration"]
+    languages  = ["Python", "TypeScript", "JavaScript", "PHP", "Java"]
+    clients_in = ["Egypt", "UAE", "Kuwait", "Australia", "Sweden"]
+    languages_spoken = ["Arabic (native)", "English (professional)"]
+    open_to    = "Remote · On-site · Relocation (KSA / UAE / EU)"
 
-    def solve(self, business_problem):
-        return self.design() >> self.build() >> self.ship()
+    def deploy(self, customer_problem):
+        return self.discover() >> self.prototype() >> self.integrate() >> self.ship()
 ```
 
-## 💼 What I deliver
+## 🔁 How I work with customers
+
+<table>
+  <tr>
+    <td width="25%" valign="top">
+      <h3>1 · Discover</h3>
+      <p>Meet the stakeholders, map the workflow, turn pain points into a clear scope and phased plan.</p>
+    </td>
+    <td width="25%" valign="top">
+      <h3>2 · Prototype</h3>
+      <p>Put a working demo in front of the customer within days, not months, and iterate on real feedback.</p>
+    </td>
+    <td width="25%" valign="top">
+      <h3>3 · Integrate & deploy</h3>
+      <p>Connect to their systems (payments, shipping, ERP, data), set up staging and production, and go live.</p>
+    </td>
+    <td width="25%" valign="top">
+      <h3>4 · Support & scale</h3>
+      <p>Monitor, fix, train the team and feed what I learn in the field back into the product.</p>
+    </td>
+  </tr>
+</table>
+
+## 🚀 Field deployments
+
+| Customer project | What I deployed | Stack |
+|---|---|---|
+| 📚 **Mahabba Book Store** | Production e-commerce: storefront, admin and API. Designed the staging and production setup (separate databases, subdomains, preview builds) and the release flow from GitHub to the client's server | Next.js · Laravel · MySQL · Vercel |
+| ✨ **[Laser Gallery](https://lasergallery.com)** | Live store with **Paymob** payments and **Bosta** shipping integrations, from storefront to Laravel back end | React · Laravel · REST APIs |
+| 🏦 **Al Ahly Misr Real Estate** | Website for a real-estate asset management company owned by Egypt's largest banks (National Bank of Egypt & Banque Misr) | Full-stack web |
+| 🏢 **Odoo ERP rollouts** | Technical and functional implementation across Accounting, Sales & CRM, Inventory, Purchase and HR | Odoo · Python · PostgreSQL |
+| 🏠 **Maskan** | Rental platform: one API serving mobile and web, admin review workflow, search and filters, AR/EN | Laravel · MySQL · REST APIs |
+| 🐪 **Livestock tracking platform** | Client-facing technical report and phased delivery plan (front end + Laravel back end), with risks and timelines | Laravel · React |
+| 🌍 **15+ client production sites** | Tourism, healthcare, retail and enterprise clients in Egypt, the Gulf, Australia and Sweden | Next.js · React · Laravel |
+
+## 🤖 What I bring to a customer
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤖 AI Agents & Automation</h3>
-      <p>Agents that use tools and APIs to run business workflows: support, sales follow-ups, reporting and internal operations.</p>
+      <h3>🤖 AI agents & automation</h3>
+      <p>Agents that call tools and APIs to run real workflows: support, sales follow-ups, reporting, operations.</p>
       <p><code>Python</code> <code>LLM APIs</code> <code>Tool calling</code> <code>n8n</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>📚 RAG Knowledge Systems</h3>
-      <p>Assistants that answer from a company's documents and databases, with cited sources and access control.</p>
+      <h3>📚 RAG on customer data</h3>
+      <p>Assistants that answer from a company's own documents and databases, with cited sources.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>pgvector</code> <code>LangChain</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧩 Full-Stack Platforms</h3>
-      <p>SaaS products, e-commerce and dashboards: scalable APIs, clean databases and fast bilingual (AR/EN) interfaces.</p>
-      <p><code>Next.js</code> <code>Node.js</code> <code>Laravel</code> <code>PostgreSQL</code></p>
+      <h3>🔌 Integrations</h3>
+      <p>Payments, shipping, ERP and third-party APIs, documented with Swagger/OpenAPI and Postman.</p>
+      <p><code>REST</code> <code>Webhooks</code> <code>Paymob</code> <code>Bosta</code> <code>Odoo</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🏢 ERP Solutions</h3>
-      <p>Odoo implementation and customization across Accounting, Sales & CRM, Inventory, Purchase and HR.</p>
-      <p><code>Odoo</code> <code>Python</code> <code>PostgreSQL</code></p>
+      <h3>🚢 Deployment & environments</h3>
+      <p>Staging and production setups, CI/CD, containers, domains and servers the customer can rely on.</p>
+      <p><code>Docker</code> <code>CI/CD</code> <code>Linux</code> <code>Vercel</code></p>
     </td>
   </tr>
 </table>
 
-## 🚀 Delivered projects
-
-| Project | What I built | Stack |
-|---|---|---|
-| 📚 **Mahabba Book Store** | Production e-commerce: storefront, admin panel and API, with separate staging and production environments | Next.js · Laravel · MySQL |
-| ✨ **Laser Gallery** | E-commerce for laser-crafted products with online payments (Paymob) and shipping (Bosta) integrations | React · Laravel · REST APIs |
-| 🏠 **Maskan** | Housing rental platform: one API serving mobile and web, admin review workflow, search and filters, AR/EN | Laravel · MySQL · REST APIs |
-| 🛒 **TIJORA** | SaaS combining online stores and SMM panels: multi-tenant dashboards with workspaces and members | React · TypeScript · Tailwind |
-| 🏢 **Divlix** | Bilingual company website with motion design and RTL/LTR support | Next.js 15 · TypeScript · Framer Motion |
-| 📱 **Mobile apps** | React Native apps published on Google Play | React Native |
-
 ## 🛠️ Tech stack
 
 <h4>🧠 Languages</h4>
-<p><img src="https://skillicons.dev/icons?i=python,java,ts,js,php&theme=dark" /></p>
+<p><img src="https://skillicons.dev/icons?i=python,ts,js,php,java&theme=dark" /></p>
 
 <h4>🤖 AI</h4>
 <p>
@@ -92,14 +119,14 @@ class MohamedNasr(SoftwareEngineer):
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" height="34" />
 </p>
 
-<h4>⚙️ Back-End & Data</h4>
-<p><img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,laravel,postgres,mysql,redis&theme=dark" /></p>
+<h4>⚙️ Back-End, Data & Integrations</h4>
+<p><img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,laravel,postgres,mysql,redis,graphql&theme=dark" /></p>
 
 <h4>🎨 Front-End & Mobile</h4>
 <p><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,html,css&theme=dark" /></p>
 
-<h4>🚢 DevOps & Tools</h4>
-<p><img src="https://skillicons.dev/icons?i=docker,git,github,linux,vercel,postman,figma&theme=dark" /></p>
+<h4>🚢 Deployment & Tools</h4>
+<p><img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,linux,vercel,git,postman,figma&theme=dark" /></p>
 
 ## 🐍 Contribution snake
 
@@ -126,9 +153,9 @@ class MohamedNasr(SoftwareEngineer):
 </p>
 
 <p align="center">
-  <b>Have a business problem AI can solve? Let's talk.</b><br/><br/>
+  <b>Need an engineer who can sit with your customers and ship? Let's talk.</b><br/><br/>
   <a href="https://www.linkedin.com/in/mohamed-nasr-elnady/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://wa.me/201155075584"><img src="https://img.shields.io/badge/Start_a_project-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+  <a href="https://wa.me/201155075584"><img src="https://img.shields.io/badge/Message_on_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:6d28d9,100:0f172a&height=120&section=footer" />
