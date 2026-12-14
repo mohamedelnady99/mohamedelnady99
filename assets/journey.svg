@@ -13,7 +13,7 @@
 
   <rect width="960" height="300" rx="14" fill="#0d1117"/>
   <text x="32" y="40" fill="#e6edf3" font-size="18" font-weight="700">My journey</text>
-  <text x="32" y="60" fill="#7d8590" font-size="12">From front-end foundations to AI solutions</text>
+  <text x="32" y="60" fill="#7d8590" font-size="12">From front-end foundations to forward deployed engineering</text>
 
   <!-- track -->
   <line x1="70" y1="160" x2="890" y2="160" stroke="#21262d" stroke-width="6" stroke-linecap="round"/>
@@ -43,7 +43,7 @@
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" begin="0.9s" dur="0.4s" fill="freeze"/>
     <circle cx="343" cy="160" r="11" fill="#006d32" stroke="#26a641" stroke-width="2"/>
-    <text x="343" y="112" fill="#39d353" font-size="12" font-weight="700" text-anchor="middle">May 2024</text>
+    <text x="343" y="112" fill="#39d353" font-size="12" font-weight="700" text-anchor="middle">2024</text>
     <text x="343" y="129" fill="#e6edf3" font-size="12" text-anchor="middle">Tech Village</text>
     <text x="343" y="145" fill="#7d8590" font-size="11" text-anchor="middle">Front-End · React Native</text>
   </g>
@@ -53,17 +53,17 @@
     <animate attributeName="opacity" from="0" to="1" begin="1.25s" dur="0.4s" fill="freeze"/>
     <circle cx="480" cy="160" r="13" fill="#26a641"/>
     <text x="480" y="196" fill="#39d353" font-size="12" font-weight="700" text-anchor="middle">2025</text>
-    <text x="480" y="213" fill="#e6edf3" font-size="12" text-anchor="middle">Odoo ERP</text>
-    <text x="480" y="229" fill="#7d8590" font-size="11" text-anchor="middle">Accounting · Sales · HR</text>
+    <text x="480" y="213" fill="#e6edf3" font-size="12" text-anchor="middle">Full-stack PHP · Odoo</text>
+    <text x="480" y="229" fill="#7d8590" font-size="11" text-anchor="middle">Laravel · ERP rollouts</text>
   </g>
 
   <!-- 5 -->
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" begin="1.6s" dur="0.4s" fill="freeze"/>
     <circle cx="617" cy="160" r="15" fill="#26a641" stroke="#39d353" stroke-width="2"/>
-    <text x="617" y="108" fill="#39d353" font-size="12" font-weight="700" text-anchor="middle">Apr 2026</text>
-    <text x="617" y="125" fill="#e6edf3" font-size="12" text-anchor="middle">Divlix</text>
-    <text x="617" y="141" fill="#7d8590" font-size="11" text-anchor="middle">Next.js 15 · AR/EN</text>
+    <text x="617" y="108" fill="#39d353" font-size="12" font-weight="700" text-anchor="middle">2026</text>
+    <text x="617" y="125" fill="#e6edf3" font-size="12" text-anchor="middle">Client deployments</text>
+    <text x="617" y="141" fill="#7d8590" font-size="11" text-anchor="middle">Payments · Shipping · Staging</text>
   </g>
 
   <!-- 6 -->
@@ -71,8 +71,8 @@
     <animate attributeName="opacity" from="0" to="1" begin="1.95s" dur="0.4s" fill="freeze"/>
     <circle cx="754" cy="160" r="17" fill="#39d353"/>
     <text x="754" y="200" fill="#39d353" font-size="12" font-weight="700" text-anchor="middle">2026</text>
-    <text x="754" y="217" fill="#e6edf3" font-size="12" text-anchor="middle">Full-stack platforms</text>
-    <text x="754" y="233" fill="#7d8590" font-size="11" text-anchor="middle">Maskan · TIJORA · Mahabba</text>
+    <text x="754" y="217" fill="#e6edf3" font-size="12" text-anchor="middle">AI Engineer</text>
+    <text x="754" y="233" fill="#7d8590" font-size="11" text-anchor="middle">Agents · RAG · Automation</text>
   </g>
 
   <!-- 7: now -->
@@ -84,7 +84,7 @@
     </circle>
     <circle cx="890" cy="160" r="20" fill="#39d353" filter="url(#glow)"/>
     <text x="890" y="165" fill="#0d1117" font-size="11" font-weight="800" text-anchor="middle">NOW</text>
-    <text x="890" y="104" fill="#39d353" font-size="12" font-weight="700" text-anchor="end">AI Solutions</text>
-    <text x="890" y="121" fill="#e6edf3" font-size="12" text-anchor="end">Agents · RAG · Python</text>
+    <text x="890" y="104" fill="#39d353" font-size="12" font-weight="700" text-anchor="end">Forward Deployed</text>
+    <text x="890" y="121" fill="#e6edf3" font-size="12" text-anchor="end">Ship with customers</text>
   </g>
 </svg>
